@@ -14,3 +14,19 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+
+
+### Cytometry in R
+
+Location: Stockholm, Sweden
+
+My favourite fluorophore: BV421
+
+Previous Coding Experiment: basically non-existent..
+
+What I hope to get from this course: general understanding and confidence in using R to analyse flow data
+
+
+
+
